@@ -2,6 +2,8 @@
 
 This page describes the step-by-step communication and protocol required to send an SMS through the D-Link DWR-932 router’s web interface.
 
+<img width="1024" height="1536" alt="sending sms via dlink dwr-932 web interface" src="https://github.com/user-attachments/assets/2d920bc2-c025-497f-80b7-8196c82fa801" />
+
 ---
 
 ## **1. Session Initialization**
